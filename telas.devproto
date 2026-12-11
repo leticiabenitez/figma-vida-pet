@@ -21,7 +21,7 @@
 					"id": "pfcod9i",
 					"type": "image",
 					"name": "Golden Retriever e Gato Tabby em Estúdio.png",
-					"src": "imagens/Golden Retriever e Gato Tabby em Estúdio.png",
+					"src": "imagens/banner.png",
 					"fit": "cover",
 					"x": 357,
 					"y": -43,
@@ -48,7 +48,7 @@
 							"visible": true,
 							"blend": "",
 							"image": {
-								"src": "imagens/Golden Retriever e Gato Tabby em Estúdio.png",
+								"src": "imagens/banner.png",
 								"mode": "contain",
 								"position": "center",
 								"transform": null,
